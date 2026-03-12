@@ -1,1 +1,16 @@
-Welcome to the TrafficSIM wiki!
+# TrafficSIM Wiki
+
+TrafficSIM 是一个基于 LSPosed 的双卡数据切换工具，按 Wi-Fi `SSID` / `BSSID` 规则自动切换默认数据卡。
+
+## 重要提示
+
+- `v1.0.4` 起更换签名证书，旧版本无法覆盖更新，请卸载重装。
+- 当前版本仅保留 LSPosed 单链路切卡，不再提供 Root 兜底。
+- 当前主要验证环境为 HyperOS 3。
+
+## 快速导航
+
+1. [使用教程](%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B)
+2. [安装与启用](%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B#2-%E5%AE%89%E8%A3%85%E4%B8%8E%E5%90%AF%E7%94%A8)
+3. [首次配置](%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B#3-%E9%A6%96%E6%AC%A1%E9%85%8D%E7%BD%AE)
+4. [日志与排查](%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B#6-%E6%97%A5%E5%BF%97%E4%B8%8E%E6%8E%92%E6%9F%A5)
